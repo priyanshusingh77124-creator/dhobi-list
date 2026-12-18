@@ -1,6 +1,6 @@
 # Dhobi List
 
-Cleans messy customer lists in the browser. A free tool and portfolio demo by [HeadScratch](https://headscratch.vercel.app).
+Cleans messy customer lists in the browser. A free tool and portfolio demo by [HeadScratch](https://headscratch.in).
 
 **Live:** https://dhobi-list.vercel.app
 

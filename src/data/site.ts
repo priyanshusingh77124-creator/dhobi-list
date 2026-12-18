@@ -106,7 +106,7 @@ export const site = {
   footer: {
     text: "Dhobi List is a demo by HeadScratch. A dhobi washes clothes for a living, and a dhobi list is the note that goes with them.",
     link: "Want yours cleaned?",
-    href: "https://headscratch.vercel.app/#contact",
+    href: "https://headscratch.in/#contact",
   },
 
   sample: `Customer name,Mobile,E-mail,City,Last order,Spent

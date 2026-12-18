@@ -10,7 +10,7 @@ const jsonLd = {
   applicationCategory: "BusinessApplication",
   operatingSystem: "Any",
   offers: { "@type": "Offer", price: 0, priceCurrency: "GBP" },
-  creator: { "@type": "Organization", name: "HeadScratch", url: "https://headscratch.vercel.app" },
+  creator: { "@type": "Organization", name: "HeadScratch", url: "https://headscratch.in" },
 };
 
 export default function Home() {
