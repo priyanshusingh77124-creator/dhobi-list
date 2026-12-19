@@ -13,6 +13,17 @@ export const site = {
   url: "https://dhobi-list.vercel.app",
   skipLink: "Skip to the list",
   newTab: "(opens in a new tab)",
+  /** Personal previews for cold messages: ?for=Business+Name&city=City. See PreviewFor. */
+  preview: {
+    names: [],
+    madeFor: "Preview made for {name}.",
+    note: "The sample list is made up. Try it on your own spreadsheet: nothing leaves your browser.",
+    cta: "Make it mine",
+    dismiss: "Close the preview bar",
+    whatsapp: "919555895510",
+    message: "Hi Priyanshu! I saw the spreadsheet clean-up preview you made for {name}. I’d like to talk about one like it.",
+    newTab: "(opens in a new tab)",
+  },
 
   hero: {
     heading: "Put your list in the wash",
